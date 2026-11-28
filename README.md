@@ -44,7 +44,9 @@ Examples of product decisions:
 
 ### Earlier work
 
-- **UNIFEST:** server and web development for a university festival platform; redesigned FCM token management with Redis.
+- **UNIFEST:** server and web developer for a university festival platform used at 6+ universities.
+  - 754 active users during a single festival, ranked #165 on the iOS App Store (Lifestyle).
+  - Reduced per-session API calls from N to 1 by redesigning FCM token management with Redis.
 - **KUIT (Konkuk Univ. IT club):** server track lead, then president in fall 2024; taught authentication, database design, and REST APIs, reviewed assignments, and organized hackathons and demo days.
 
 ### Education
